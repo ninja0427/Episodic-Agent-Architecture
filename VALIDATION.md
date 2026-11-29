@@ -1,12 +1,12 @@
 # Publication validation
 
-## Expanded historical case studies
+## Correction of source classification
 
-The revision adds source metadata and historical cases involving cycle records, tool parsing, saved-run recovery, shared inputs and a separate Strata CPU prototype. It does not change the reference runner or add historical prototype results to the reference runner's tests.
+The expanded historical case studies were incorrectly placed in this repository. Their source archive concerns Strata research. They have been withdrawn as architecture evidence and preserved in Strata LLM Lab. The [correction notice](research/historical-case-studies.md) retains the old address and explains the scope.
 
-For this revision, `python -m unittest discover -s tests -v` passed all eleven existing tests. Publication preparation also checked English prose, relative links, JSON syntax, sensitive-data patterns and selected source hashes. These are publication and CPU checks; no live VeniceCLI cycle, model, paid API or GPU experiment was run.
+Earlier read-only review accepted that expansion but missed the classification error. Its approval does not establish the corrected content's completeness. The reference runner and its tests are unchanged. Tests reported below concern the reference software, not the withdrawn Strata cases.
 
-Separate read-only review accepted the expanded cases and their source correspondence. The review checked the distinction between Venice observations, the historical Strata prototype and the new reference runner. Publication review is not independent reproduction of a model experiment.
+The correction passed the publication scan for sensitive-data patterns, syntax, relative links and English narrative. Manifest verification checks the packaged file bytes. These checks do not validate the architecture's performance or prove that historical observations are complete.
 
 ## Checks run for this release
 

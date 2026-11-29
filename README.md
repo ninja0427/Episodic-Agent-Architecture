@@ -4,7 +4,7 @@
 
 This independent 2026 research collection by [ninja0427](https://github.com/ninja0427) documents an execution architecture used in VeniceCLI: an outer, non-AI runner starts a fresh agent CLI process for a work cycle, the process reads the current task records, performs a bounded unit of work, records its outcome, and exits. A later process reconstructs the context needed to continue.
 
-An **episode** is a work cycle. It can contain multiple instructions and model/tool calls. Restarting the agent CLI does **not** mean restarting the inference server or reloading model weights. The architecture is independent of Strata; [Strata LLM Lab](https://github.com/ninja0427/strata-llm-lab) contains the related local-model and workflow research.
+An **episode** is a work cycle. It can contain multiple instructions and model/tool calls. Restarting the agent CLI does **not** mean restarting the inference server or reloading model weights. The architecture is independent of Strata; [Strata LLM Lab](https://github.com/ninja0427/strata-llm-lab) contains separate local-model and workflow research; its results are not evidence for this architecture.
 
 ```mermaid
 flowchart LR
@@ -23,8 +23,7 @@ flowchart LR
 |---|---|
 | [Architecture](docs/architecture.md) | Process boundaries, state, and what an episode means |
 | [2026 findings](research/2026-findings.md) | Operational failures, fixes, and unresolved limits |
-| [Historical case studies](research/historical-case-studies.md) | Missing ledger writes, tool contracts, saved-run recovery and a separate Strata CPU prototype |
-| [Historical source catalog](evidence/historical-sources.json) | Retained source hashes for the expanded cases |
+| [Publication correction](research/historical-case-studies.md) | Withdrawal of Strata cases that were incorrectly classified as architecture evidence |
 | [Evidence map](evidence/code-map.md) | Source inspection, hashes, and narrow lifecycle excerpts |
 | [Evaluation protocol](research/evaluation-protocol.md) | How to test quality, cost, and recovery without assuming the answer |
 | [Reference implementation](reference/episodic_runner.py) | A small CPU-only teaching example |

@@ -42,4 +42,4 @@ If an agent performs a side effect and crashes before committing the handoff, re
 
 The architectural boundary is the worker contract, not a particular model. A worker may call an API, use an already loaded local model, or run a deterministic fixture. Compatibility still has to be implemented and tested per adapter. This repository's reference includes only the fixture; it does not claim tested support for every CLI or provider.
 
-The [Strata collection](https://github.com/ninja0427/strata-llm-lab) provides related transport, document-reading, and local-resource findings. Its runtime timings are not measurements of this architecture's benefit.
+The separate [Strata collection](https://github.com/ninja0427/strata-llm-lab) covers transport, document-reading and local-resource findings; its results are not evidence for this architecture.

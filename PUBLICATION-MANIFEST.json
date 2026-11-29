@@ -29,8 +29,8 @@
     },
     {
       "path": "docs/architecture.md",
-      "bytes": 4477,
-      "sha256": "cd78903071f9c7a8847841f0cc3dc12ef986e4bf99abd6b21223becf0688d21e"
+      "bytes": 4454,
+      "sha256": "8e1a7d7ae84cbd05cd5c7d1dc1c057d91d26fcff0bf7d3e64e1942cd9d9956f9"
     },
     {
       "path": "docs/reference-example.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "evidence/historical-sources.json",
-      "bytes": 4137,
-      "sha256": "d945aa2303e3e85947f451c635b41234d4cc89acd3ba69bf3442a29c980486be"
+      "bytes": 491,
+      "sha256": "8c33f4016823fc6b088f53d50d72b771ad3ccbcbe44fb54b497b7793dc587ffe"
     },
     {
       "path": "evidence/sources.json",
@@ -74,8 +74,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4574,
-      "sha256": "e4f34e1063732923cbf8c26aa2bd57bfb4229e18fdea26fe9c4cbd00b00cfecd"
+      "bytes": 4499,
+      "sha256": "4b4ff9436f365ddba2f5af58def73c2d831d86e39d39baf8381b88e98354bcc6"
     },
     {
       "path": "reference/episodic_runner.py",
@@ -84,8 +84,8 @@
     },
     {
       "path": "research/2026-findings.md",
-      "bytes": 6036,
-      "sha256": "3747b637d1999231c03ec50464d5332d6245a22fc6d50705133bca766c9e8cb0"
+      "bytes": 5804,
+      "sha256": "e2015412647648dbfcb76b271675b760e2fe307dfeb039cd82ffa94c2d981a39"
     },
     {
       "path": "research/community-evidence.md",
@@ -99,8 +99,8 @@
     },
     {
       "path": "research/historical-case-studies.md",
-      "bytes": 6477,
-      "sha256": "a6d6f6ff5a613c52c510cc48abad43914e8167398df5c9f02729c65d2c20126b"
+      "bytes": 964,
+      "sha256": "cd51a9c85b85cb65e1f0af02ecb75d4ca4164908ffbc9e3c8ed01f08b8874fcc"
     },
     {
       "path": "tests/test_episodes.py",
@@ -124,8 +124,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 3327,
-      "sha256": "7f58592d3d964b553eae4dd5c3e5ba52561ed9eabdd2a9106622ca7edc7e4617"
+      "bytes": 3330,
+      "sha256": "3f963ee3c49f51b9e8f81303fcca8cc7ae5739b98aed2b0d38f4c5ba663fe173"
     }
   ]
 }

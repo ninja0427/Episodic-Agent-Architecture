@@ -18,7 +18,7 @@ The transferable lesson is to record distinct events: launch requested, launch a
 
 The archived notes warn that killing the outer runner can leave its CLI child alive. The inspected watchdog attempts direct child termination, and the stop marker primarily prevents future launches. Neither establishes immediate cancellation of all descendants or remote requests. [E01, E06]
 
-Resource cleanup should therefore be verified independently. A PID may be reused, a model server can outlive an agent, and a network request can continue after the local caller exits. The Strata research separately tracked these distinctions in its controlled trials; those trials are not a general guarantee for VeniceCLI.
+Resource cleanup should therefore be verified independently. A PID may be reused, a model server can outlive an agent, and a network request can continue after the local caller exits. The inspected VeniceCLI stopping paths do not establish a general cleanup guarantee.
 
 ## Shared state can lose updates
 
@@ -40,7 +40,7 @@ This is adjacent workflow research. The original private business cases are not 
 
 ## Transport and tool contracts still matter
 
-A fresh process does not repair a model/client interface mismatch. Historical DeepSeek/Venice tool-call issues and the later local Strata client were different paths. Success in the newer local path did not retroactively fix the older failure. The Strata research also rejected treating incomplete streams or silently repaired JSON as successful tasks. [Related Strata report](https://github.com/ninja0427/strata-llm-lab/blob/main/research/2026-report.md)
+A fresh process does not by itself repair a model/client interface mismatch. This is a design constraint, not a result measured by the public fixture. Historical Strata client results belong to the separate Strata collection and are not used here to validate episodic execution.
 
 The general requirement is to carry failure state into the next episode rather than erase it. An incomplete operation should be marked uncertain or blocked until its actual effect is checked. A small local example can demonstrate this state transition without pretending to validate every remote tool.
 
