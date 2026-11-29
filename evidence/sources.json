@@ -1,0 +1,65 @@
+[
+  {
+    "id": "E01",
+    "title": "Outer runner: child launch, round bounds and stopping",
+    "source_kind": "inspected_local_source",
+    "original_sha256": "187d1ddb29700b67298cbc36691066c7509e66d5b5b3c7575acf722f69361e70",
+    "original_bytes": 17645
+  },
+  {
+    "id": "E02",
+    "title": "CLI startup, pending instructions and automatic work cycle",
+    "source_kind": "inspected_local_source",
+    "original_sha256": "2298d8fae402511ad1d1458fe44fbd0ad82b7b580d50d1ffe1ff10f755408e11",
+    "original_bytes": 34077
+  },
+  {
+    "id": "E03",
+    "title": "Context reconstruction, inner execution and session state",
+    "source_kind": "inspected_local_source",
+    "original_sha256": "b7b2e3fab76e4687ae173625e44e70a0dcd20a028c2fb9cfa09632b4f4d15385",
+    "original_bytes": 127981
+  },
+  {
+    "id": "E04",
+    "title": "Explicit session save and restore support",
+    "source_kind": "inspected_local_source",
+    "original_sha256": "b06193d0d28a01fbc8989aa63da392757d47af0bbbf4f2fde33660e3914fb853",
+    "original_bytes": 6640
+  },
+  {
+    "id": "E05",
+    "title": "Architecture rationale and progress-versus-result rule",
+    "source_kind": "historical_document",
+    "original_sha256": "68fd5e29c323effe85777099869717928cd3a75301c3369c9f45dc94e6a5989e",
+    "original_bytes": 3631
+  },
+  {
+    "id": "E06",
+    "title": "Historical duplicate-launch and process-lifetime observations",
+    "source_kind": "historical_document",
+    "original_sha256": "4d0451ca1dd2d1e0a0e35c17379abc796ce1fc339c7b7cefc4ae1fc13693c59c",
+    "original_bytes": 1817
+  },
+  {
+    "id": "E07",
+    "title": "Historical shared-file race, locking and replacement",
+    "source_kind": "historical_document",
+    "original_sha256": "35d1f00780c36435c5ae7e0056f8a0030bc9c34badcd93bf4d5e0b12422346c6",
+    "original_bytes": 1711
+  },
+  {
+    "id": "E08",
+    "title": "Historical fixed/dynamic prompt placement research",
+    "source_kind": "historical_document",
+    "original_sha256": "4b550ce19db5fce713a265e798d3c7f993343f72448965f661baa8fa4dca77ad",
+    "original_bytes": 2158
+  },
+  {
+    "id": "E09",
+    "title": "Decision-stage convergence rather than extra debate rounds",
+    "source_kind": "historical_document",
+    "original_sha256": "b3ae9f4167c24b3e37a776be5bbdefd3ac56bb7267b9a57c4e757d0e8d2cfbec",
+    "original_bytes": 13790
+  }
+]

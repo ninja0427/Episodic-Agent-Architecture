@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "scope": "All publication files except this manifest; .git/runtime/cache directories excluded",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 4864,
+      "sha256": "e6ada5bf0388d10a44a1eb7aa1b6d240f4407f26e36865b4c6753f78ac3586d7"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 4477,
+      "sha256": "cd78903071f9c7a8847841f0cc3dc12ef986e4bf99abd6b21223becf0688d21e"
+    },
+    {
+      "path": "docs/reference-example.md",
+      "bytes": 2622,
+      "sha256": "25fb97ef57ebef604637baad07f4cdf71f65e5a60cfb84e2236b434b7e207537"
+    },
+    {
+      "path": "evidence/code-map.md",
+      "bytes": 2736,
+      "sha256": "6f68c2884f7fe52e9ab6d8ca04738bf15bfa33f5650b7b0082adda484ab83e61"
+    },
+    {
+      "path": "evidence/sources.json",
+      "bytes": 2331,
+      "sha256": "240827ff6131a59ddc07af01c37878c130be0eed5d6cc697ecdd4c1809599188"
+    },
+    {
+      "path": "examples/mock_worker.py",
+      "bytes": 1171,
+      "sha256": "59b042f02f25fe596f768bc61cc4c5a67fb40b35d363460d784c671d4d7c4d18"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1061,
+      "sha256": "f052092e65c1bdda1f0363c8a0615b67704b2c1c4f1efaa79c75067e69bb7765"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 857,
+      "sha256": "6f17eb2095a82b84b7b29519f042489e75a1bac3a7a811338496a8df1df0efd5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3707,
+      "sha256": "bbcb20e4527e36fbf09aa608f8123e1f40547358f2c077c065810bd836ef5860"
+    },
+    {
+      "path": "reference/episodic_runner.py",
+      "bytes": 6277,
+      "sha256": "d5a50d867860a67b2aab944272927145cdf9ec179d29a47d190c2df3340cd042"
+    },
+    {
+      "path": "research/2026-findings.md",
+      "bytes": 6036,
+      "sha256": "3747b637d1999231c03ec50464d5332d6245a22fc6d50705133bca766c9e8cb0"
+    },
+    {
+      "path": "research/evaluation-protocol.md",
+      "bytes": 1895,
+      "sha256": "8c03bae33fb52ba1d2a3cbb72fe5834c5ba13e85b3263241be670c393789ae5e"
+    },
+    {
+      "path": "tests/test_episodes.py",
+      "bytes": 3941,
+      "sha256": "102f5a5d3a9fe9de9b7d5f65dbaa924e403f9bb27514f730273047fd9666899c"
+    },
+    {
+      "path": "tools/verify_manifest.py",
+      "bytes": 757,
+      "sha256": "060d7f9cbe46e049a256a48a53e56641a878d7f0ab3c469120963d9200ea2ebf"
+    },
+    {
+      "path": "validation/unit-tests.txt",
+      "bytes": 912,
+      "sha256": "6e17a251a7adcd34ab2fa5036f6e256f6b3f137ab789ececfd6eaa1e69d53bc4"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 2392,
+      "sha256": "cf67efc524915e66772df9d0ec4146f361003f9025172fa1680ddcef655f605f"
+    }
+  ]
+}

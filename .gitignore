@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local execution and private material
+.env.*
+!.env.example
+/runtime/
+/private/
+/sessions/
+/models/
+*.gguf
+*.safetensors
+*.pem
+*.key
+*.sqlite3*
+*.tar.gz
+*.zip
+*.rar
