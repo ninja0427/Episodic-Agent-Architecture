@@ -8,9 +8,24 @@
       "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/reproduction-report.md",
+      "bytes": 1340,
+      "sha256": "e606b4bcadf8171dc6132cc679682ba94ead67cbaf59f8300f2b8dd77ab12e30"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/usage-report.md",
+      "bytes": 1347,
+      "sha256": "f27cfe7363b4ca2000abb8c1fea5946d65f6265911fb97703457bdf419d1492f"
+    },
+    {
       "path": ".gitignore",
       "bytes": 4864,
       "sha256": "e6ada5bf0388d10a44a1eb7aa1b6d240f4407f26e36865b4c6753f78ac3586d7"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1964,
+      "sha256": "ca93d59ba94fb03273ffb31518e491de3076b1dc06c3b81260016b27bb3b2342"
     },
     {
       "path": "docs/architecture.md",
@@ -21,6 +36,11 @@
       "path": "docs/reference-example.md",
       "bytes": 2622,
       "sha256": "25fb97ef57ebef604637baad07f4cdf71f65e5a60cfb84e2236b434b7e207537"
+    },
+    {
+      "path": "docs/try-it.md",
+      "bytes": 3529,
+      "sha256": "fadc28c614736a4cdf076d3fba1685407f37916abe38b8a26a25bf21e68a2cfb"
     },
     {
       "path": "evidence/code-map.md",
@@ -49,8 +69,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3707,
-      "sha256": "bbcb20e4527e36fbf09aa608f8123e1f40547358f2c077c065810bd836ef5860"
+      "bytes": 4297,
+      "sha256": "3b5f825e8feb10ea1dab3196d2bb72bd123e60a8e54cdb3be4f86e2c98a4c7e1"
     },
     {
       "path": "reference/episodic_runner.py",
@@ -61,6 +81,11 @@
       "path": "research/2026-findings.md",
       "bytes": 6036,
       "sha256": "3747b637d1999231c03ec50464d5332d6245a22fc6d50705133bca766c9e8cb0"
+    },
+    {
+      "path": "research/community-evidence.md",
+      "bytes": 1797,
+      "sha256": "42050fa3a32b09f5e4547cc1db6a4eb9c139655622491d49d1929337576edf9c"
     },
     {
       "path": "research/evaluation-protocol.md",
@@ -81,6 +106,11 @@
       "path": "validation/unit-tests.txt",
       "bytes": 912,
       "sha256": "6e17a251a7adcd34ab2fa5036f6e256f6b3f137ab789ececfd6eaa1e69d53bc4"
+    },
+    {
+      "path": "validation/walkthrough.md",
+      "bytes": 861,
+      "sha256": "c3841b08ad7ad9ca4a286dc77d0629ce2bf30f3c0856366e7f62fd3b5e5bc3eb"
     },
     {
       "path": "VALIDATION.md",

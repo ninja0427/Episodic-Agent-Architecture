@@ -28,6 +28,10 @@ flowchart LR
 | [Reference implementation](reference/episodic_runner.py) | A small CPU-only teaching example |
 | [Validation](VALIDATION.md) | Checks actually run on this publication |
 
+## Try it and report what happened
+
+Follow the [CPU-only walkthrough](docs/try-it.md) to inspect the handoff between fresh worker processes. Share a [reproduction result](https://github.com/ninja0427/Episodic-Agent-Architecture/issues/new?template=reproduction-report.md) or a [real use case](https://github.com/ninja0427/Episodic-Agent-Architecture/issues/new?template=usage-report.md), including failures. [Contribution guidance](CONTRIBUTING.md) and the [community evidence register](research/community-evidence.md) keep fixture checks, independent use, and unverified claims separate.
+
 ## Run the example
 
 Python 3.10+ and its standard library are sufficient. From the repository root:
