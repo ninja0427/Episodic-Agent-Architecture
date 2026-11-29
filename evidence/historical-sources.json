@@ -1,0 +1,101 @@
+{
+  "scope": "Historical sources; these are separate from the public CPU reference implementation.",
+  "sources": [
+    {
+      "id": "X021",
+      "group": "stage1",
+      "title": "Shared input hold report",
+      "original_sha256": "a4129802ea5c74a0a3c51471b34485f2193c791ad10080cbbc58700de14b50da",
+      "original_bytes": 4541,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X027",
+      "group": "stage1",
+      "title": "Shared input inventory audit",
+      "original_sha256": "29f4dd8597e549d088606747f9ed0a1fa085cc6a9aeb157f4ca84065f122032f",
+      "original_bytes": 3406,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X031",
+      "group": "adapters",
+      "title": "Durable CPU broker and transport results",
+      "original_sha256": "b976501fda979c999a2246043fe177b689d59dbabc27b4f914dbbe1194073cd2",
+      "original_bytes": 10649,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X032",
+      "group": "adapters",
+      "title": "Saved-response recovery CPU results",
+      "original_sha256": "2e1745eb93b244f82cfad1d3d1bb68dba61f4a135873766fb517aa9709f9ec83",
+      "original_bytes": 6667,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X033",
+      "group": "adapters",
+      "title": "Saved-schema adapter review",
+      "original_sha256": "2738fc21efd378513e2d0190eadb6caa4ec941a93ae73e4151d8e0199792b13b",
+      "original_bytes": 2934,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X034",
+      "group": "adapters",
+      "title": "Report delivery claim review",
+      "original_sha256": "43aee09855050c54b4cdd82995b7887f4cb67c0d8f70c4da87832c44792ecb5a",
+      "original_bytes": 3333,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X040",
+      "group": "operations",
+      "title": "Venice cycle ledger and resets",
+      "original_sha256": "f5c00b5934666d3150467c10391155f0935600ccd1d22bf805bea16c7f1bf305",
+      "original_bytes": 13054,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X041",
+      "group": "operations",
+      "title": "Venice parser and persistence reference",
+      "original_sha256": "687baeef13f58612776047a65ab49c98039baee9dd26830f8edbe5fbd865cf78",
+      "original_bytes": 35655,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X042",
+      "group": "operations",
+      "title": "Delegation conversion patch",
+      "original_sha256": "ae38eb32414e6499e75b08617e0e4bb6c8fda4224f436039e6284382b579430f",
+      "original_bytes": 3337,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X043",
+      "group": "operations",
+      "title": "Delegation omission investigation",
+      "original_sha256": "c4ffbf224e0d4443afc29dc558fdaf1cdcc9e686c5bc53a81002743f6e684553",
+      "original_bytes": 5106,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X044",
+      "group": "operations",
+      "title": "Custom CLI resume and architecture account",
+      "original_sha256": "e1dc92c14ff6678dd2c0dd7409a85090d2e00ed97c0f598ee0fe0e989d6eebca",
+      "original_bytes": 28656,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X046",
+      "group": "operations",
+      "title": "Historical multimodel plan",
+      "original_sha256": "3a1de658c9c70ba682d33db62f25fc1e48b325a535e7d03787ce257cdf4f68ae",
+      "original_bytes": 31526,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    }
+  ]
+}

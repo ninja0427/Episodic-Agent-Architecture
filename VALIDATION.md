@@ -1,5 +1,13 @@
 # Publication validation
 
+## Expanded historical case studies
+
+The revision adds source metadata and historical cases involving cycle records, tool parsing, saved-run recovery, shared inputs and a separate Strata CPU prototype. It does not change the reference runner or add historical prototype results to the reference runner's tests.
+
+For this revision, `python -m unittest discover -s tests -v` passed all eleven existing tests. Publication preparation also checked English prose, relative links, JSON syntax, sensitive-data patterns and selected source hashes. These are publication and CPU checks; no live VeniceCLI cycle, model, paid API or GPU experiment was run.
+
+Separate read-only review accepted the expanded cases and their source correspondence. The review checked the distinction between Venice observations, the historical Strata prototype and the new reference runner. Publication review is not independent reproduction of a model experiment.
+
 ## Checks run for this release
 
 Environment: Windows, Python 3.10.11. The reference uses deterministic subprocess fixtures. No model, GPU, provider account, or API request was used.

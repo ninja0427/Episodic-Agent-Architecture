@@ -23,6 +23,8 @@ flowchart LR
 |---|---|
 | [Architecture](docs/architecture.md) | Process boundaries, state, and what an episode means |
 | [2026 findings](research/2026-findings.md) | Operational failures, fixes, and unresolved limits |
+| [Historical case studies](research/historical-case-studies.md) | Missing ledger writes, tool contracts, saved-run recovery and a separate Strata CPU prototype |
+| [Historical source catalog](evidence/historical-sources.json) | Retained source hashes for the expanded cases |
 | [Evidence map](evidence/code-map.md) | Source inspection, hashes, and narrow lifecycle excerpts |
 | [Evaluation protocol](research/evaluation-protocol.md) | How to test quality, cost, and recovery without assuming the answer |
 | [Reference implementation](reference/episodic_runner.py) | A small CPU-only teaching example |

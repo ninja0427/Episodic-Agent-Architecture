@@ -48,6 +48,11 @@
       "sha256": "6f68c2884f7fe52e9ab6d8ca04738bf15bfa33f5650b7b0082adda484ab83e61"
     },
     {
+      "path": "evidence/historical-sources.json",
+      "bytes": 4137,
+      "sha256": "d945aa2303e3e85947f451c635b41234d4cc89acd3ba69bf3442a29c980486be"
+    },
+    {
       "path": "evidence/sources.json",
       "bytes": 2331,
       "sha256": "240827ff6131a59ddc07af01c37878c130be0eed5d6cc697ecdd4c1809599188"
@@ -69,8 +74,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4297,
-      "sha256": "3b5f825e8feb10ea1dab3196d2bb72bd123e60a8e54cdb3be4f86e2c98a4c7e1"
+      "bytes": 4574,
+      "sha256": "e4f34e1063732923cbf8c26aa2bd57bfb4229e18fdea26fe9c4cbd00b00cfecd"
     },
     {
       "path": "reference/episodic_runner.py",
@@ -91,6 +96,11 @@
       "path": "research/evaluation-protocol.md",
       "bytes": 1895,
       "sha256": "8c03bae33fb52ba1d2a3cbb72fe5834c5ba13e85b3263241be670c393789ae5e"
+    },
+    {
+      "path": "research/historical-case-studies.md",
+      "bytes": 6477,
+      "sha256": "a6d6f6ff5a613c52c510cc48abad43914e8167398df5c9f02729c65d2c20126b"
     },
     {
       "path": "tests/test_episodes.py",
@@ -114,8 +124,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 2392,
-      "sha256": "cf67efc524915e66772df9d0ec4146f361003f9025172fa1680ddcef655f605f"
+      "bytes": 3327,
+      "sha256": "7f58592d3d964b553eae4dd5c3e5ba52561ed9eabdd2a9106622ca7edc7e4617"
     }
   ]
 }
